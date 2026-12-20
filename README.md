@@ -23,8 +23,6 @@ One turn of the session loop:
 5. Any text for the child passes through a critic and safety filters, with fixed fallbacks.
 6. Every event is logged for offline recalibration.
 
-```
-
 ## Repository layout
 
 ```
@@ -50,11 +48,7 @@ docs/       blueprint, diagrams, decision notes
 
 This is a prototype and does not collect data from real children. Any pilot would require written parental consent, a minimal pseudonymous profile (nickname, age band, interaction events), no camera, microphone, photos or location, and de-identified puzzle context only when calling an LLM provider. Frustration and engagement signals come from taps and timings only. Children's data regulations (for example India's DPDP Act, COPPA, GDPR) should be reviewed with a qualified lawyer before any public release.
 
-## Design decisions and limitations
-
-Decision notes live in [docs/decisions.md](docs/decisions.md)
-
-Known limitations:
+## Known limitations:
 
 - Evidence so far comes from simulated learners, not real children.
 - One domain (number sense and logic) and one age band.
